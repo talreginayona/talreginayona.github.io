@@ -152,9 +152,9 @@ dialog::backdrop{background:rgba(21,16,10,.7)}
 .gal .orn::before{background:linear-gradient(90deg,transparent,#d9b779)}
 .gal .orn::after{background:linear-gradient(90deg,#d9b779,transparent)}
 .gal .orn svg{width:22px;height:22px}
-.ggrid{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.6vw,20px)}
+.ggrid{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(12px,1.6vw,20px)}
 .ph{position:relative;margin:0;padding:6px;border:1px solid rgba(217,183,121,.55);background:rgba(38,29,19,.5);cursor:zoom-in;aspect-ratio:4/5;transition:transform .5s,border-color .5s,box-shadow .5s}
-.ph.wide{grid-column:span 2;aspect-ratio:1.62/1}
+.ph{grid-column:span 3}.ph.wide{grid-column:span 8;aspect-ratio:1.62/1}.ph.tall{grid-column:span 4;aspect-ratio:auto}.ph.tall img{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px)}
 .ph.wide img{object-position:50% 65%}
 .ph.wide+.ph{aspect-ratio:auto}
 .ph::after{content:"";position:absolute;inset:6px;outline:1px solid rgba(217,183,121,.3);outline-offset:-8px;pointer-events:none}
@@ -164,7 +164,7 @@ dialog::backdrop{background:rgba(21,16,10,.7)}
 #lb::backdrop{background:rgba(26,20,12,.88)}
 #lb img{display:block;max-width:min(92vw,1000px);max-height:86vh;border:1px solid #d9b779}
 #lb button{position:absolute;top:8px;left:8px;width:40px;height:40px;border-radius:50%;border:1px solid #d9b779;background:rgba(38,29,19,.8);color:#f5efe0;font-size:24px;cursor:pointer}
-@media(max-width:700px){.ggrid{grid-template-columns:1fr 1fr}.ph.wide{grid-column:1/-1;aspect-ratio:4/3}.ph.wide+.ph{aspect-ratio:4/5}}
+@media(max-width:700px){.ggrid{grid-template-columns:1fr 1fr}.ph{grid-column:auto}.ph.tall{grid-column:1/-1;aspect-ratio:4/5}.ph.wide{grid-column:1/-1;aspect-ratio:4/3}.ph.wide+.ph{aspect-ratio:4/5}}
 @media(prefers-reduced-motion:reduce){.ph{transition:none}}
 
 .tst{position:relative;background:radial-gradient(40% 30% at 15% 20%,rgba(217,183,121,.08),transparent 100%),#8c7962;color:#f7f0e7;padding:clamp(50px,7vw,90px) clamp(20px,5vw,64px) clamp(70px,9vw,110px);text-align:center}
@@ -474,6 +474,7 @@ footer .lnk:hover{color:#e2c38c}
  <div class="orn rv" aria-hidden="true"><svg class="sym" viewBox="0 0 48 48"><path d="M24 6l3 15 15 3-15 3-3 15-3-15-15-3 15-3z"/></svg></div>
  <div class="ggrid">
   <button type="button" class="ph rv wide" data-src="img/tarot.jpg"><img src="img/tarot.jpg" alt="קלפי טארוט ופיסות עופרת מתוך טיפול" loading="lazy"></button>
+  <button type="button" class="ph rv tall" data-src="img/tarot2.jpg"><img src="img/tarot2.jpg" alt="קלפי טארוט ונרות" loading="lazy"></button>
   <button type="button" class="ph rv" data-src="img/lead1.jpg"><img src="img/lead1.jpg" alt="עופרת אחרי טקס ניקוי בעופרת" loading="lazy"></button>
   <button type="button" class="ph rv" data-src="img/lead2.jpg"><img src="img/lead2.jpg" alt="עופרת אחרי טקס ניקוי בעופרת" loading="lazy"></button>
   <button type="button" class="ph rv" data-src="img/lead3.jpg"><img src="img/lead3.jpg" alt="עופרת אחרי טקס ניקוי בעופרת" loading="lazy"></button>
